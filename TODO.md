@@ -1,4 +1,5 @@
 # Todo list
 
 - [X] Docker devel env
-- [ ] Improvement on gracefully handling errors
+- [X] Improvement on gracefully handling errors
+- [X] Precompute vignettes
